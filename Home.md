@@ -21,3 +21,5 @@ So we can't list every game-related library ever. What are we including?
 * Must be active. That can be hard to rigorously define, but let's just rough it out as "the developers have done stuff in the last 3 or 6 months ish" as a start
 * Must be written in Python or focused on Python
 * Making games must be a significant part of its use
+
+Maybe in the future, we'll have ecosystem pages that get into the major libraries for each engine.
