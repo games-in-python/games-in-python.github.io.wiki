@@ -1,5 +1,12 @@
 Ok, so some meta
 
+Why
+---
+
+A lot of not-PyGame python gamedev just isn't well known. Let's fix that.
+
+This is meant to be kind of a mix of Rust's [are](https://www.arewewebyet.org/) [we](https://areweguiyet.com/) [whatever](https://arewegameyet.com/) [yet](https://www.arewelearningyet.com/) (those guys need a webring) and [ActivityPub Rocks](http://activitypub.rocks/).
+
 Focus
 -----
 
