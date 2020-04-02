@@ -30,3 +30,14 @@ So we can't list every game-related library ever. What are we including?
 * Making games must be a significant part of its use
 
 Maybe in the future, we'll have ecosystem pages that get into the major libraries for each engine.
+
+Framework or Hardware Layer?
+----------------------------
+
+Still trying to figure this out, since some of them (Pyglet, Harfang) can straddle the line, but the questions I'm asking so far:
+
+* Is an event loop provided by default?
+* Is rendering code provided by default?
+* Is game structure provided?
+
+If yes, you might be a framework. If no, you might be a hardware library
